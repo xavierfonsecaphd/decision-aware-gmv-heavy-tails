@@ -2,7 +2,7 @@
 
 Code that reproduces every numerical result in
 
-> Dr. Xavier Fonseca. *Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios.* Submitted to ACM Transactions on Intelligent Systems and Technology, 2026.
+> Xavier Fonseca. *Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios.* Submitted to ACM Transactions on Intelligent Systems and Technology, 2026.
 
 The article studies when a statistical accuracy criterion (such as Frobenius loss) and the decision a covariance estimate drives (the global minimum-variance portfolio) rank estimators differently, and how decision losses should be compared when returns have finite variance but infinite fourth moment.
 
