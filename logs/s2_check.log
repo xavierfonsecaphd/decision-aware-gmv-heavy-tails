@@ -1,0 +1,19 @@
+t2.5 LIMIT R*: {'P_LW_better': 0.497, 'median': -0.061, 'q25': -2.787, 'q75': 5.079}
+t2.5 250 {'P_LW_better': 0.655, 'median_Q': 2.4262, 'q25': -2.0795, 'q75': 5.8362, 'corr_lin': -0.0695, 'med_relerr_lin': 1.6837, 'mean_RL_S': 0.1504, 'mean_RL_LW': 0.1131, 'median_rel_gain': 0.1819} [0s]
+t2.5 1000 {'P_LW_better': 0.6035, 'median_Q': 1.5509, 'q25': -2.7484, 'q75': 5.582, 'corr_lin': 0.1136, 'med_relerr_lin': 1.3117, 'mean_RL_S': 0.0812, 'mean_RL_LW': 0.0698, 'median_rel_gain': 0.0881} [0s]
+t2.5 4000 {'P_LW_better': 0.602, 'median_Q': 1.3935, 'q25': -2.3695, 'q75': 5.9746, 'corr_lin': -0.1024, 'med_relerr_lin': 1.0162, 'mean_RL_S': 0.0493, 'mean_RL_LW': 0.0471, 'median_rel_gain': 0.06} [1s]
+t2.5 16000 {'P_LW_better': 0.58, 'median_Q': 1.2588, 'q25': -2.3909, 'q75': 5.994, 'corr_lin': 0.0632, 'med_relerr_lin': 0.7521, 'mean_RL_S': 0.0312, 'mean_RL_LW': 0.0311, 'median_rel_gain': 0.0411} [2s]
+t3.0 LIMIT R*: {'P_LW_better': 0.505, 'median': 0.096, 'q25': -3.788, 'q75': 6.318}
+t3.0 250 {'P_LW_better': 0.674, 'median_Q': 2.7054, 'q25': -1.3052, 'q75': 6.2389, 'corr_lin': 0.1005, 'med_relerr_lin': 1.3736, 'mean_RL_S': 0.1, 'mean_RL_LW': 0.0786, 'median_rel_gain': 0.1776} [0s]
+t3.0 1000 {'P_LW_better': 0.6215, 'median_Q': 1.8883, 'q25': -2.2916, 'q75': 6.4074, 'corr_lin': 0.2196, 'med_relerr_lin': 1.0689, 'mean_RL_S': 0.0458, 'mean_RL_LW': 0.0408, 'median_rel_gain': 0.0781} [0s]
+t3.0 4000 {'P_LW_better': 0.6035, 'median_Q': 1.7285, 'q25': -2.5013, 'q75': 6.5452, 'corr_lin': 0.4346, 'med_relerr_lin': 0.722, 'mean_RL_S': 0.0204, 'mean_RL_LW': 0.0202, 'median_rel_gain': 0.045} [1s]
+t3.0 16000 {'P_LW_better': 0.5713, 'median_Q': 1.0546, 'q25': -2.8197, 'q75': 6.6072, 'corr_lin': 0.2535, 'med_relerr_lin': 0.4797, 'mean_RL_S': 0.0101, 'mean_RL_LW': 0.0096, 'median_rel_gain': 0.0173} [2s]
+t3.5 LIMIT R*: {'P_LW_better': 0.501, 'median': 0.042, 'q25': -6.192, 'q75': 7.929}
+t3.5 250 {'P_LW_better': 0.6995, 'median_Q': 3.2672, 'q25': -0.934, 'q75': 7.081, 'corr_lin': -0.0619, 'med_relerr_lin': 1.2193, 'mean_RL_S': 0.0737, 'mean_RL_LW': 0.0581, 'median_rel_gain': 0.1752} [0s]
+t3.5 1000 {'P_LW_better': 0.629, 'median_Q': 2.5689, 'q25': -2.457, 'q75': 7.4742, 'corr_lin': 0.6057, 'med_relerr_lin': 0.818, 'mean_RL_S': 0.0268, 'mean_RL_LW': 0.0246, 'median_rel_gain': 0.0761} [0s]
+t3.5 4000 {'P_LW_better': 0.578, 'median_Q': 1.606, 'q25': -3.3224, 'q75': 7.7118, 'corr_lin': 0.8879, 'med_relerr_lin': 0.5252, 'mean_RL_S': 0.0117, 'mean_RL_LW': 0.0107, 'median_rel_gain': 0.0263} [1s]
+t3.5 16000 {'P_LW_better': 0.5613, 'median_Q': 1.3343, 'q25': -3.9877, 'q75': 7.5397, 'corr_lin': 0.3326, 'med_relerr_lin': 0.3261, 'mean_RL_S': 0.0036, 'mean_RL_LW': 0.0035, 'median_rel_gain': 0.012} [2s]
+gauss 250 {'P_LW_better': 0.6485, 'median_Q': 1.0252, 'q25': -0.778, 'q75': 2.7476, 'corr_lin': 0.8348, 'med_relerr_lin': 0.8062, 'mean_RL_S': 0.0204, 'mean_RL_LW': 0.019, 'median_rel_gain': 0.0648} [0s]
+gauss 1000 {'P_LW_better': 0.59, 'median_Q': 0.6408, 'q25': -1.4458, 'q75': 2.4055, 'corr_lin': 0.9557, 'med_relerr_lin': 0.4374, 'mean_RL_S': 0.005, 'mean_RL_LW': 0.0049, 'median_rel_gain': 0.0203} [0s]
+gauss 4000 {'P_LW_better': 0.525, 'median_Q': 0.1777, 'q25': -1.7482, 'q75': 2.2209, 'corr_lin': 0.9897, 'med_relerr_lin': 0.2178, 'mean_RL_S': 0.0012, 'mean_RL_LW': 0.0012, 'median_rel_gain': 0.0028} [1s]
+gauss 16000 {'P_LW_better': 0.5537, 'median_Q': 0.367, 'q25': -1.6965, 'q75': 2.2641, 'corr_lin': 0.9971, 'med_relerr_lin': 0.1081, 'mean_RL_S': 0.0003, 'mean_RL_LW': 0.0003, 'median_rel_gain': 0.0029} [2s]

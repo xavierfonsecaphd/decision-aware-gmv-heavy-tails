@@ -1,0 +1,6 @@
+0.5 250 {'ERL': 0.0594, 'se': 0.0018, 'Esv2': 0.0124, 'ratio_lower': 4.7983, 'ratio_upper': 0.5031, 'ratio_pm1': 0.9597}
+0.5 1000 {'ERL': 0.0256, 'se': 0.0011, 'Esv2': 0.0056, 'ratio_lower': 4.6019, 'ratio_upper': 0.4339, 'ratio_pm1': 0.9204}
+0.5 4000 {'ERL': 0.0106, 'se': 0.0005, 'Esv2': 0.0025, 'ratio_lower': 4.2389, 'ratio_upper': 0.4195, 'ratio_pm1': 0.8478}
+0.8 250 {'ERL': 0.0378, 'se': 0.0008, 'Esv2': 0.0075, 'ratio_lower': 5.0474, 'ratio_upper': 0.2692, 'ratio_pm1': 1.0095}
+0.8 1000 {'ERL': 0.0148, 'se': 0.0004, 'Esv2': 0.003, 'ratio_lower': 5.0121, 'ratio_upper': 0.2334, 'ratio_pm1': 1.0024}
+0.8 4000 {'ERL': 0.0065, 'se': 0.0003, 'Esv2': 0.0013, 'ratio_lower': 4.9926, 'ratio_upper': 0.2303, 'ratio_pm1': 0.9985}

@@ -1,0 +1,10 @@
+beta 0.5 n 500 {'scaled_mean': 0.769, 'se': 0.019, 'ratio_neff': 0.803}
+beta 0.5 n 2000 {'scaled_mean': 0.699, 'se': 0.034, 'ratio_neff': 0.809}
+beta 0.5 n 8000 {'scaled_mean': 0.639, 'se': 0.056, 'ratio_neff': 0.844}
+beta 0.5 n 32000 {'scaled_mean': 0.591, 'se': 0.08, 'ratio_neff': 0.789}
+beta 0.8 n 500 {'scaled_mean': 0.458, 'se': 0.008, 'ratio_neff': 0.879}
+beta 0.8 n 2000 {'scaled_mean': 0.378, 'se': 0.009, 'ratio_neff': 0.881}
+beta 0.8 n 8000 {'scaled_mean': 0.338, 'se': 0.019, 'ratio_neff': 0.89}
+beta 0.8 n 32000 {'scaled_mean': 0.361, 'se': 0.046, 'ratio_neff': 0.962}
+size beta 0.5 {'SUB': 0.058, 'CBB': 0.084}
+size beta 0.8 {'SUB': 0.024, 'CBB': 0.046}

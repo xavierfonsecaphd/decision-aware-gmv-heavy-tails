@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios"
+type: software
+authors:
+  - family-names: Fonseca
+    given-names: Xavier
+    orcid: "https://orcid.org/0000-0003-0558-3172"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+preferred-citation:
+  type: article
+  title: "Decision-Aware Evaluation of Covariance Estimators under Heavy Tails, with Application to Minimum-Variance Portfolios"
+  authors:
+    - family-names: Fonseca
+      given-names: Xavier
+      orcid: "https://orcid.org/0000-0003-0558-3172"
+  year: 2026
+  notes: "Submitted to ACM Transactions on Intelligent Systems and Technology"

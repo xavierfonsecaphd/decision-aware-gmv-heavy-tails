@@ -1,0 +1,8 @@
+nu=2.5 n=250 k=200: Hill tail index of RL = 2.31
+nu=2.5 n=250 k=1000: Hill tail index of RL = 2.35
+nu=2.5 n=1000 k=200: Hill tail index of RL = 2.53
+nu=2.5 n=1000 k=1000: Hill tail index of RL = 2.05
+nu=3.0 n=250 k=200: Hill tail index of RL = 2.65
+nu=3.0 n=250 k=1000: Hill tail index of RL = 2.36
+nu=3.0 n=1000 k=200: Hill tail index of RL = 2.58
+nu=3.0 n=1000 k=1000: Hill tail index of RL = 1.87

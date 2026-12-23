@@ -1,0 +1,7 @@
+/home/claude/pkg/decision-aware-gmv-heavy-tails/code/ht_limit_law.py:44: RuntimeWarning: invalid value encountered in sqrt
+  g = lambda r: (2 / np.pi) * (np.sqrt(1 - r**2) + r * np.arcsin(np.clip(r, -1, 1)))
+kappa=3.5 skew n=  1000  scaled quantiles [ 5.1641  8.4951 15.1614 27.7799 47.8807]  KS vs limit 0.513  mean RL 6.192e-02  median RL 4.067e-02
+kappa=3.5 skew n=  4000  scaled quantiles [ 6.6342 11.6126 20.3318 36.8502 62.7103]  KS vs limit 0.405  mean RL 2.685e-02  median RL 1.662e-02
+kappa=3.5 skew n= 16000  scaled quantiles [ 8.2358 14.0589 25.5514 46.1358 80.4936]  KS vs limit 0.313  mean RL 1.180e-02  median RL 6.366e-03
+kappa=3.5 skew n= 64000  scaled quantiles [  9.2613  16.0859  28.2446  53.0153 102.7474]  KS vs limit 0.265  mean RL 4.619e-03  median RL 2.145e-03
+kappa=3.5 skew LIMIT          quantiles [ 16.6902  28.645   49.8242  85.9787 154.4734]

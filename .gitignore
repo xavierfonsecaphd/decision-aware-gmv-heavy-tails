@@ -1,0 +1,5 @@
+data/raw/
+data/processed/
+results/series/
+__pycache__/
+*.pyc

@@ -1,0 +1,7 @@
+phi identity check: 1.11e-16
+sym  kappa=2.5: predicted K = 0.312 (MC se 0.000) | n^(a-1)*mean RL by n: [0.465 0.411 0.371 0.367]
+sym  kappa=3.0: predicted K = 1.331 (MC se 0.002) | n^(a-1)*mean RL by n: [1.373 1.219 1.431 1.377 1.123]
+sym  kappa=3.5: predicted K = 7.039 (MC se 0.012) | n^(a-1)*mean RL by n: [4.984 5.311 6.007 5.721]
+skew kappa=2.5: predicted K = 0.561 (MC se 0.000) | n^(a-1)*mean RL by n: [0.714 0.676 0.645 0.63 ]
+skew kappa=3.0: predicted K = 3.552 (MC se 0.004) | n^(a-1)*mean RL by n: [2.834 3.072 3.035 3.109 3.739]
+skew kappa=3.5: predicted K = 25.215 (MC se 0.033) | n^(a-1)*mean RL by n: [11.012 13.507 16.792 18.588]

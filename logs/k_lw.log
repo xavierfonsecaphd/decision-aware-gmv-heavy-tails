@@ -1,0 +1,3 @@
+nu=2.5: K_sample=0.3115  K_LW=0.3171  ratio=1.018  median rho at u=1,10,100: [0.083, 0.853, 1.0]
+nu=3.0: K_sample=1.3205  K_LW=1.2928  ratio=0.979  median rho at u=1,10,100: [0.189, 1.0, 1.0]
+nu=3.5: K_sample=7.1375  K_LW=6.9413  ratio=0.973  median rho at u=1,10,100: [0.274, 1.0, 1.0]

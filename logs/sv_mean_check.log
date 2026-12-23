@@ -1,0 +1,16 @@
+beta=0.5 seed=20261214: K_dep = 0.691 (C+=0.120, E h=0.628, integral=2.869, lags=244) [4s]
+beta=0.5 seed=20261215: K_dep = 0.692 (C+=0.120, E h=0.628, integral=2.871, lags=243) [4s]
+beta=0.5 seed=20261216: K_dep = 0.694 (C+=0.120, E h=0.628, integral=2.884, lags=217) [4s]
+beta=0.5: K_dep = 0.692 +- 0.001 over 3 seeds
+  n=   500 reps=20000: n^(a-1) E RL = 0.841 +- 0.008 [3s]
+  n=  2000 reps=12000: n^(a-1) E RL = 0.769 +- 0.016 [5s]
+  n=  8000 reps=6000: n^(a-1) E RL = 0.696 +- 0.021 [10s]
+  n= 32000 reps=3000: n^(a-1) E RL = 0.636 +- 0.033 [19s]
+beta=0.8 seed=20261214: K_dep = 0.391 (C+=1.426, E h=3.185, integral=1.556, lags=1380) [8s]
+beta=0.8 seed=20261215: K_dep = 0.352 (C+=1.409, E h=3.185, integral=1.421, lags=1444) [8s]
+beta=0.8 seed=20261216: K_dep = 0.353 (C+=1.426, E h=3.185, integral=1.408, lags=1218) [7s]
+beta=0.8: K_dep = 0.365 +- 0.022 over 3 seeds
+  n=   500 reps=20000: n^(a-1) E RL = 0.507 +- 0.003 [3s]
+  n=  2000 reps=12000: n^(a-1) E RL = 0.426 +- 0.005 [5s]
+  n=  8000 reps=6000: n^(a-1) E RL = 0.368 +- 0.007 [10s]
+  n= 32000 reps=3000: n^(a-1) E RL = 0.360 +- 0.016 [19s]

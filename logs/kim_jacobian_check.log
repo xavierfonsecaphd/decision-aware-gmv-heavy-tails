@@ -1,0 +1,3 @@
+n=3: |J - J_fd|=1.6e-09  |J - M(w^T(x)I)|=2.8e-17  rank J=2 (n-1=2)  sv(J)/(|w| sv(M)) max dev=2.2e-16  dim ker((S^-1)^2)=0  dim ker(ww^T (x) S^-2)=6
+n=5: |J - J_fd|=1.2e-09  |J - M(w^T(x)I)|=6.9e-18  rank J=4 (n-1=4)  sv(J)/(|w| sv(M)) max dev=4.4e-16  dim ker((S^-1)^2)=0  dim ker(ww^T (x) S^-2)=20
+n=8: |J - J_fd|=7.0e-10  |J - M(w^T(x)I)|=3.5e-18  rank J=7 (n-1=7)  sv(J)/(|w| sv(M)) max dev=6.7e-16  dim ker((S^-1)^2)=0  dim ker(ww^T (x) S^-2)=56

@@ -1,0 +1,12 @@
+R1a     worst = 1.317e-11
+R1b     worst = 4.166e-12
+R2      worst = 7.656e-13
+R3      worst = 2.211e-10
+R4      worst = 1.480e-13
+R5viol  worst = 0.000e+00
+R6viol  worst = 0.000e+00
+R8      worst = 7.593e-13
+R6 attainment: R/V = 3.515625000000  Kantorovich (k-1)^2/(4k) = 3.515625000000
+R7 s=   1e-03: R/(|w|^2|E|^2 cond) = 3.708e+00
+R7 s=   1e+00: R/(|w|^2|E|^2 cond) = 3.708e-03
+R7 s=   1e+03: R/(|w|^2|E|^2 cond) = 3.708e-06

@@ -1,0 +1,5 @@
+kappa=3.0 sym n=  1000  scaled quantiles [0.8864 1.546  2.8119 4.9973 8.7956]  KS vs limit 0.107  mean RL 4.340e-02  median RL 2.812e-02
+kappa=3.0 sym n=  4000  scaled quantiles [0.9484 1.6197 2.7841 5.349  9.9699]  KS vs limit 0.088  mean RL 1.928e-02  median RL 1.105e-02
+kappa=3.0 sym n= 16000  scaled quantiles [ 0.9188  1.6159  2.9383  5.7071 12.0023]  KS vs limit 0.064  mean RL 1.131e-02  median RL 4.627e-03
+kappa=3.0 sym n= 64000  scaled quantiles [ 0.9321  1.6085  3.0551  6.1687 14.2111]  KS vs limit 0.042  mean RL 5.445e-03  median RL 1.909e-03
+kappa=3.0 sym LIMIT          quantiles [ 0.9273  1.6791  3.2441  7.1127 19.1923]

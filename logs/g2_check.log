@@ -1,0 +1,18 @@
+kappa=2.5 a=1.25 gam=0.1919  max_{p<a} EA^p = 0.9983  EA^a=1.000000  ElogA=-0.0364
+   Hill(h), k=2000: 1.099  (target a=1.25)
+   Hill(h), k=10000: 1.236  (target a=1.25)
+   theta#0: E[th'U0]=-0.0032  E[|Y0+R'|^a-|R'|^a]=0.0926 (se 0.0021)
+   theta#1: E[th'U0]=+0.0021  E[|Y0+R'|^a-|R'|^a]=0.1403 (se 0.0033)
+   theta#2: E[th'U0]=-0.0000  E[|Y0+R'|^a-|R'|^a]=0.1743 (se 0.0039)
+kappa=3.0 a=1.5 gam=0.1843  max_{p<a} EA^p = 0.9980  EA^a=1.000000  ElogA=-0.0418
+   Hill(h), k=2000: 1.467  (target a=1.5)
+   Hill(h), k=10000: 1.452  (target a=1.5)
+   theta#0: E[th'U0]=+0.0003  E[|Y0+R'|^a-|R'|^a]=0.4310 (se 0.0102)
+   theta#1: E[th'U0]=-0.0004  E[|Y0+R'|^a-|R'|^a]=0.2406 (se 0.0058)
+   theta#2: E[th'U0]=-0.0011  E[|Y0+R'|^a-|R'|^a]=0.2131 (se 0.0050)
+kappa=3.5 a=1.75 gam=0.1772  max_{p<a} EA^p = 0.9977  EA^a=1.000000  ElogA=-0.0473
+   Hill(h), k=2000: 2.184  (target a=1.75)
+   Hill(h), k=10000: 1.932  (target a=1.75)
+   theta#0: E[th'U0]=+0.0029  E[|Y0+R'|^a-|R'|^a]=0.3880 (se 0.0102)
+   theta#1: E[th'U0]=-0.0001  E[|Y0+R'|^a-|R'|^a]=0.1985 (se 0.0054)
+   theta#2: E[th'U0]=+0.0011  E[|Y0+R'|^a-|R'|^a]=0.1827 (se 0.0051)
